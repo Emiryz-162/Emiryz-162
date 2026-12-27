@@ -38,4 +38,4 @@ Yazılımcıyım ve günümün büyük kısmını yapay zekâyla bir şeyler ür
 
 ---
 
-<p align="center">Yeni projeler ve videolar için <a href="https://www.youtube.com/@BenEmirAI">YouTube</a> ve <a href="https://x.com/KULLANICI_ADI">X</a>'te takip edebilirsiniz.</p>
+<p align="center">Yeni projeler ve videolar için <a href="https://www.youtube.com/@BenEmirAI">YouTube</a> ve <a href="https://x.com/BenEmirAI">X</a>'te takip edebilirsiniz.</p>
